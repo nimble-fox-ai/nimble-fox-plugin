@@ -1,0 +1,20 @@
+{
+  "name": "nimblefox",
+  "interface": {
+    "displayName": "Nimble Fox"
+  },
+  "plugins": [
+    {
+      "name": "nimblefox",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

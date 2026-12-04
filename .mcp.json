@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nimblefox": {
+      "type": "http",
+      "url": "https://nimblefox.ai/mcp"
+    }
+  }
+}

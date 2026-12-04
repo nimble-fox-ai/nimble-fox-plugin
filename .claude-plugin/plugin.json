@@ -1,0 +1,27 @@
+{
+  "name": "nimblefox",
+  "version": "0.1.0",
+  "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+  "author": {
+    "name": "Nimble Fox Oy",
+    "email": "support@nimblefox.ai",
+    "url": "https://nimblefox.ai"
+  },
+  "homepage": "https://nimblefox.ai/docs/agents",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "hosting",
+    "deploy",
+    "html5",
+    "agents"
+  ],
+  "displayName": "Nimble Fox",
+  "repository": "https://github.com/nimble-fox-ai/nimble-fox-plugin",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://nimblefox.ai/docs/agents",
+  "supportUrl": "https://nimblefox.ai/about",
+  "privacyPolicyUrl": "https://nimblefox.ai/privacy",
+  "termsOfServiceUrl": "https://nimblefox.ai/terms",
+  "mcpServers": "./.mcp.json"
+}

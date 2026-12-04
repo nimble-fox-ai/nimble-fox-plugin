@@ -1,0 +1,28 @@
+# Validates the plugin on every push to main and every pull request, with Claude Code's and Gemini CLI's own
+# validators at pinned versions. Neither needs a sign-in. Staged by the Nimble Fox repo's scripts/publish; copy it to
+# .github/workflows/validate.yml.
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - name: Every JSON file parses
+        run: git ls-files '*.json' | xargs -n1 node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))'
+      - name: Claude Code
+        run: npx -y @anthropic-ai/claude-code@2.1.308 plugin validate --strict .
+      - name: Gemini CLI
+        run: npx -y @google/gemini-cli@0.72.0 extensions validate .

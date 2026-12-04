@@ -1,0 +1,36 @@
+{
+  "name": "nimblefox",
+  "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+  "owner": {
+    "name": "Nimble Fox Oy",
+    "email": "support@nimblefox.ai",
+    "url": "https://nimblefox.ai"
+  },
+  "plugins": [
+    {
+      "name": "nimblefox",
+      "displayName": "Nimble Fox",
+      "source": "./",
+      "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+      "version": "0.1.0",
+      "category": "deployment",
+      "keywords": [
+        "games",
+        "hosting",
+        "deploy",
+        "html5"
+      ],
+      "relevance": {
+        "topic": "Web game hosting",
+        "signals": {
+          "cli": [
+            "nimblefox"
+          ],
+          "filesRead": [
+            "**/nimblefox.json"
+          ]
+        }
+      }
+    }
+  ]
+}

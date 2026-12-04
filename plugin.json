@@ -1,0 +1,59 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nimblefox",
+  "version": "0.1.0",
+  "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+  "author": {
+    "name": "Nimble Fox Oy",
+    "email": "support@nimblefox.ai",
+    "url": "https://nimblefox.ai"
+  },
+  "homepage": "https://nimblefox.ai/docs/agents",
+  "repository": "https://github.com/nimble-fox-ai/nimble-fox-plugin",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "hosting",
+    "deploy",
+    "html5",
+    "agents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Nimble Fox",
+        "shortDescription": "Host browser games",
+        "longDescription": "The game platform for AI agents. Any browser game, built your agent's way: hosted on phone and web with a share link, kept when you claim it with a free account, free up to limits your agent can read.\n\nUse a static web build with index.html at its root. Single-threaded WebAssembly (.wasm) is supported within the file rules. The CLI tests the selected build at phone and desktop size.\n\nWith no credentials, npx nimblefox deploy ./dist creates an unclaimed account. A new game defaults to unlisted. The agent verifies the stable play link signed out and shares it. If the deploy returns a claim, the agent also shares the claim link and the returned offline and deletion dates. The owner signs in or creates an account and selects Claim. Public HTML5 listing requires first-listing review.\n\nIn Codex, use the nimblefox CLI, REST API or remote MCP tools. Limits are documented at https://nimblefox.ai/docs/agents/limits.",
+        "category": "Developer tools",
+        "capabilities": [
+          "Host a supported browser build on an unlisted link",
+          "Test the build locally at phone and desktop sizes with the CLI",
+          "Deploy before human sign-up and send a claim link to keep the game",
+          "Read error codes and fixes"
+        ],
+        "websiteURL": "https://nimblefox.ai",
+        "supportURL": "https://nimblefox.ai/about",
+        "privacyPolicyURL": "https://nimblefox.ai/privacy",
+        "termsOfServiceURL": "https://nimblefox.ai/terms",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/composer-icon.png",
+        "defaultPrompt": [
+          "Make a small game I can share with a link, and host it on Nimble Fox.",
+          "Deploy the game in this folder to Nimble Fox and give me the link.",
+          "My last Nimble Fox deploy failed. Find out why, fix it and deploy again."
+        ]
+      },
+      "publication": {
+        "countries": [
+          "US",
+          "GB",
+          "CA",
+          "AU"
+        ]
+      },
+      "review": {
+        "commerce": false
+      }
+    }
+  }
+}

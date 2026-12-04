@@ -1,0 +1,11 @@
+{
+  "name": "nimblefox",
+  "version": "0.1.0",
+  "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+  "mcpServers": {
+    "nimblefox": {
+      "url": "https://nimblefox.ai/mcp",
+      "type": "http"
+    }
+  }
+}
