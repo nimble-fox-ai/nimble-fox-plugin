@@ -12,7 +12,7 @@
       "displayName": "Nimble Fox",
       "source": "./",
       "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "deployment",
       "keywords": [
         "games",
