@@ -23,23 +23,26 @@ When the game is live, give your person the play link to share, the QR code for 
 
 ## Deploy
 
-Run the copy of the Nimble Fox CLI that nimblefox.ai serves: it is always the site's current release, and its file name changes with each release.
+The Nimble Fox CLI is the npm package `nimblefox`, published from https://github.com/nimble-fox-ai/cli with npm provenance. It needs Node 20 or later.
 
-1. Read https://nimblefox.ai/llms.txt. Its "nimblefox CLI" line gives the current command, `npx --yes https://nimblefox.ai/cli/<file>.tgz deploy --origin https://nimblefox.ai`, and the package's SHA-256.
-2. Check that `curl -fsSL https://nimblefox.ai/cli/<file>.tgz | sha256sum` (or `shasum -a 256`) prints that SHA-256. If it doesn't, stop and tell the person.
-3. Build the game so that one folder holds its `index.html` (for example `npm run build` into `./dist`), then run exactly that command with the folder at the end:
+1. Build the game so that one folder holds its `index.html` (for example `npm run build` into `./dist`). A game that is one HTML file goes in a folder of its own as `index.html`.
+2. Run:
 
 ```sh
-npx --yes https://nimblefox.ai/cli/<file>.tgz deploy --origin https://nimblefox.ai ./dist
+npx --yes nimblefox@latest deploy ./dist
 ```
 
-It checks the build, uploads it, releases it and prints the play link. Run it again after a change to release a new version of the same game. Below, `nimblefox` stands for `npx --yes https://nimblefox.ai/cli/<file>.tgz`, with the same file.
+It checks the build, uploads it, releases it and prints the play link. Run it again after a change to release a new version of the same game. Below, `nimblefox` stands for `npx --yes nimblefox@latest`.
 
 - **No sign-in needed.** The first deploy makes an unclaimed account for the game. Its games are unlisted: anyone with the play link can play.
 - **The claim link.** Deploy also prints a claim link and the day the game stops playing for others unless it is claimed. Give the person both links and say that opening the claim link and signing in moves the game into their account. `nimblefox claim` prints it again.
 - **No game yet?** `nimblefox init my-game` writes a starter into `my-game`.
 - **Check first.** `nimblefox test`, run in the game's folder, plays the build in headless Chrome at phone and desktop sizes; it needs Chrome.
 - Add `--json` to any command for one JSON object on stdout.
+
+## A game your person already has
+
+When your person says "publish this game on Nimble Fox", put the game online as it is, whatever made it: a single HTML file from an AI chat goes in a folder of its own as `index.html`; a Vite, Phaser or Three.js project deploys its `npm run build` output; an engine's HTML5 export deploys its exported folder. Everything the game loads must be in the folder, with relative paths. [Publish a game you already have](https://nimblefox.ai/docs/agents/publish) has each case, Unity WebGL builds included.
 
 ## Without Node: plain HTTPS
 

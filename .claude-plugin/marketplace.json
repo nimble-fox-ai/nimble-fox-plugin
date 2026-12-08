@@ -11,7 +11,7 @@
       "displayName": "Nimble Fox",
       "source": "./",
       "description": "Host and share web games on Nimble Fox: upload a build, share it by link and release new versions, with multiplayer, saves, leaderboards, in-app purchases, listing in Explore and share links. An agent deploys with no account; the person claims the game later.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "category": "deployment",
       "keywords": [
         "games",
