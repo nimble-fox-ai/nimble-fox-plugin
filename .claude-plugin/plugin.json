@@ -1,10 +1,9 @@
 {
   "name": "nimblefox",
-  "version": "0.1.1",
-  "description": "The game platform for AI agents: any browser game online in one command, free, no sign-up to deploy.",
+  "version": "0.1.2",
+  "description": "Host and share web games on Nimble Fox: upload a build, share it by link and release new versions, with multiplayer, saves, leaderboards, in-app purchases, listing in Explore and share links. An agent deploys with no account; the person claims the game later.",
   "author": {
-    "name": "Nimble Fox Oy",
-    "email": "support@nimblefox.ai",
+    "name": "Nimble Fox",
     "url": "https://nimblefox.ai"
   },
   "homepage": "https://nimblefox.ai/docs/agents",
