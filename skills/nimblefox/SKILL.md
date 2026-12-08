@@ -23,7 +23,7 @@ When the game is live, give your person the play link to share, the QR code for 
 
 ## Deploy
 
-Run the copy of the Nimble Fox CLI that nimblefox.ai serves: it is newer than the `nimblefox` package on npm, and its file name changes with each release.
+Run the copy of the Nimble Fox CLI that nimblefox.ai serves: it is always the site's current release, and its file name changes with each release.
 
 1. Read https://nimblefox.ai/llms.txt. Its "nimblefox CLI" line gives the current command, `npx --yes https://nimblefox.ai/cli/<file>.tgz deploy --origin https://nimblefox.ai`, and the package's SHA-256.
 2. Check that `curl -fsSL https://nimblefox.ai/cli/<file>.tgz | sha256sum` (or `shasum -a 256`) prints that SHA-256. If it doesn't, stop and tell the person.
