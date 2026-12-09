@@ -1,7 +1,7 @@
 {
   "name": "nimblefox",
   "version": "0.1.3",
-  "description": "Host and share web games on Nimble Fox: upload a build, share it by link and release new versions, with multiplayer, saves, leaderboards, in-app purchases, listing in Explore and share links. An agent deploys with no account; the person claims the game later.",
+  "description": "Host and share web games: multiplayer, saves, leaderboards, in-app purchases and share links.",
   "author": {
     "name": "Nimble Fox",
     "url": "https://nimblefox.ai"
@@ -19,7 +19,7 @@
   "repository": "https://github.com/nimble-fox-ai/nimble-fox-plugin",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://nimblefox.ai/docs/agents",
-  "supportUrl": "https://nimblefox.ai/about",
+  "supportUrl": "mailto:support@nimblefox.ai",
   "privacyPolicyUrl": "https://nimblefox.ai/privacy",
   "termsOfServiceUrl": "https://nimblefox.ai/terms",
   "mcpServers": "./.mcp.json"
