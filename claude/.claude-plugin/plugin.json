@@ -1,0 +1,26 @@
+{
+  "name": "nimblefox",
+  "version": "0.1.4",
+  "description": "Host and share web games: multiplayer, saves, leaderboards, in-app purchases and share links.",
+  "author": {
+    "name": "Nimble Fox",
+    "url": "https://nimblefox.ai"
+  },
+  "homepage": "https://nimblefox.ai/docs/agents",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "hosting",
+    "deploy",
+    "html5",
+    "agents"
+  ],
+  "displayName": "Nimble Fox",
+  "repository": "https://github.com/nimble-fox-ai/nimble-fox-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://nimblefox.ai/docs/agents",
+  "supportUrl": "mailto:support@nimblefox.ai",
+  "privacyPolicyUrl": "https://nimblefox.ai/privacy",
+  "termsOfServiceUrl": "https://nimblefox.ai/terms",
+  "mcpServers": "./.mcp.json"
+}
