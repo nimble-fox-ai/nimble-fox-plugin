@@ -1,6 +1,6 @@
 ---
 name: nimblefox
-description: Publish and share web games on Nimble Fox through its MCP connector: a play link to share, a QR code for phones, leaderboards, saves, real-time multiplayer without running a server, and listing in Explore. The game runs sandboxed, with no outside APIs. Use when a person asks to host, publish or share a web game by link, on Nimble Fox or with no host named, or wants a game they are making to be playable from a link. The connector signs the person in to a Nimble Fox account.
+description: "Publish and share web games on Nimble Fox through its MCP connector: a play link to share, a QR code for phones, leaderboards, saves, real-time multiplayer without running a server, and listing in Explore. The game runs sandboxed, with no outside APIs. Use when a person asks to host, publish or share a web game by link, on Nimble Fox or with no host named, or wants a game they are making to be playable from a link. The connector signs the person in to a Nimble Fox account."
 ---
 
 # Nimble Fox
