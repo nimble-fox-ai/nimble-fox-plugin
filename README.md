@@ -1,6 +1,6 @@
 # Nimble Fox
 
-The game platform for AI agents. Any browser game, built your agent's way: hosted on phone and web with a share link, kept when you claim it with a free account, free up to limits your agent can read.
+The game platform for AI agents. Browser games, built your agent's way: hosted on phone and web with a share link, kept when you claim it with a free account, free up to limits your agent can read.
 
 This plugin adds the `nimblefox` skill and the remote MCP server at `https://nimblefox.ai/mcp` for testing and
 deploying a browser game. Run `npx nimblefox test --json` before `npx nimblefox deploy ./dist`.
