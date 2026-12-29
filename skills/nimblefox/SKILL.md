@@ -15,7 +15,7 @@ What a game gets here:
 - Saves, and in-app purchases.
 - Sell your game or in-app items: contact Nimble Fox at support@nimblefox.ai and we set it up. A game sells once we've set it up and real sales are open.
 - Listing in Explore once Nimble Fox's listing review passes.
-- `nimblefox deploy` needs no sign-up: it prints the game's play link, plus a claim link the person can use later to keep it. Claiming the games with a free Nimble Fox account keeps them, and they keep free links; on a free plan, a game made after the claim needs Pro to share by link.
+- `nimblefox deploy` needs no sign-up: it prints the game's play link, plus a claim link the person can use later to keep it. Claiming the games with a free Nimble Fox account keeps them and their links.
 
 The game runs in a sandboxed frame that loads only its own files and can't call other sites' APIs, so keep scores on Nimble Fox's leaderboards. `localStorage` and `sessionStorage` work in it, and IndexedDB doesn't: when the code of a version you upload names `localStorage`, it lasts across visits on the game's Nimble Fox page, on computers and phones, kept on the player's device, though not in an embed.
 
@@ -23,7 +23,7 @@ When the game is live, give your person the play link to share, the QR code for 
 
 ## Deploy
 
-The Nimble Fox CLI is the npm package `nimblefox`, published from https://github.com/nimble-fox-ai/cli with npm provenance. It needs Node 20 or later.
+The Nimble Fox CLI is the npm package `nimblefox`, published from https://github.com/nimble-fox-ai/cli. It needs Node 20 or later.
 
 1. Build the game so that one folder holds its `index.html` (for example `npm run build` into `./dist`). A game that is one HTML file goes in a folder of its own as `index.html`.
 2. Run:
